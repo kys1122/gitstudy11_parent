@@ -1,0 +1,3 @@
+[submodule "gitstudy11_child"]
+	path = gitstudy11_child
+	url = https://github.com/kys1122/gitstudy11_child.git
